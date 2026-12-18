@@ -1,0 +1,5 @@
+# local ignores - copper-owl-tower
+*.swp
+coverage/
+.obsidian/workspace.json
+.DS_Store
